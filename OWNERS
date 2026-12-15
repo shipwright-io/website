@@ -1,5 +1,4 @@
 approvers:
-- qu1queee
 - adambkaplan
 - otaviof
 - SaschaSchwarze0
@@ -14,6 +13,7 @@ reviewers:
 
 emeritus_approvers:
 - sbose78
+- qu1queee # 2026-12-15
 
 emeritus_reviewers:
 - gabemontero
